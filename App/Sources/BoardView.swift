@@ -91,7 +91,7 @@ struct HouseLayer: View, Equatable {
     let gifts: Int
     let geo: BoardGeometry
 
-    static func == (a: HouseLayer, b: HouseLayer) -> Bool { a.stage.id == b.stage.id && a.gifts == b.gifts && a.geo == b.geo }
+    nonisolated static func == (a: HouseLayer, b: HouseLayer) -> Bool { a.stage.id == b.stage.id && a.gifts == b.gifts && a.geo == b.geo }
 
     var body: some View {
         Canvas { ctx, _ in

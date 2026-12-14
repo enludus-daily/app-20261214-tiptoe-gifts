@@ -139,7 +139,7 @@ struct ScreenshotScene: View {
     }
 
     /// 最短の道を途中まで進み、見つかる 1 手を選んだ場面
-    static func caughtModel(_ stage: Stage) -> PlayModel {
+    @MainActor static func caughtModel(_ stage: Stage) -> PlayModel {
         let sol = stage.solutionActions
         for k in stride(from: sol.count / 2, to: sol.count, by: 1) {
             let probe = PlayModel(stage: stage)

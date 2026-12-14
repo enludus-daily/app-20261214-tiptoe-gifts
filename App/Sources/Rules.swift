@@ -2,7 +2,7 @@ import Foundation
 
 // しのび足の配達の規則。scripts/sim/rules.py と同じ式・同じ順番にする（テストで 90 軒の最短の手数を突き合わせる）。
 
-enum Dir: Character, CaseIterable, Sendable, Codable {
+enum Dir: Character, CaseIterable, Sendable {
     case n = "N", e = "E", s = "S", w = "W"
 
     var dx: Int { switch self { case .e: 1; case .w: -1; default: 0 } }

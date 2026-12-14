@@ -152,7 +152,7 @@ struct SettingsView: View {
                             }
                         }
                         section("Pro") {
-                            Button(app.isPro ? "Pro を使っています" : "Pro について") { app.showPaywall = true }
+                            Button(app.isPro ? LocalizedStringKey("Pro を使っています") : LocalizedStringKey("Pro について")) { app.showPaywall = true }
                                 .accessibilityIdentifier("settings.pro")
                             Button("購入を復元") { Task { await app.store.restore() } }
                         }

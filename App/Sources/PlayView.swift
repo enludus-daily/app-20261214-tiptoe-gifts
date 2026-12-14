@@ -134,7 +134,7 @@ struct PlayView: View {
                 model.act(.wait)
             }
         }
-        .frame(height: 128)
+        .frame(height: 132)
     }
 
     private func hint() {
@@ -271,9 +271,9 @@ struct DPad: View {
     var body: some View {
         Grid(horizontalSpacing: 4, verticalSpacing: 4) {
             GridRow {
-                Color.clear.frame(width: 50, height: 40)
+                Color.clear.frame(width: 50, height: 38)
                 arrow(.n, "chevron.up", "main.up")
-                Color.clear.frame(width: 50, height: 40)
+                Color.clear.frame(width: 50, height: 38)
             }
             GridRow {
                 arrow(.w, "chevron.left", "main.left")
@@ -283,7 +283,7 @@ struct DPad: View {
                         Text("足あと").font(Theme.body(10, weight: .bold)).lineLimit(1).minimumScaleFactor(0.6)
                     }
                     .foregroundStyle(hintOn ? Theme.deep : Theme.lamp)
-                    .frame(width: 50, height: 40)
+                    .frame(width: 50, height: 38)
                     .background(Circle().fill(hintOn ? Theme.lamp : Theme.night))
                 }
                 .buttonStyle(PressStyle())
@@ -291,9 +291,9 @@ struct DPad: View {
                 arrow(.e, "chevron.right", "main.right")
             }
             GridRow {
-                Color.clear.frame(width: 50, height: 40)
+                Color.clear.frame(width: 50, height: 38)
                 arrow(.s, "chevron.down", "main.down")
-                Color.clear.frame(width: 50, height: 40)
+                Color.clear.frame(width: 50, height: 38)
             }
         }
         .fixedSize()
@@ -304,7 +304,7 @@ struct DPad: View {
             Image(systemName: icon)
                 .font(.system(size: 20, weight: .heavy))
                 .foregroundStyle(Theme.deep)
-                .frame(width: 50, height: 40)
+                .frame(width: 50, height: 38)
                 .background(RoundedRectangle(cornerRadius: Theme.radiusM, style: .continuous).fill(Theme.snow))
         }
         .buttonStyle(PressStyle())

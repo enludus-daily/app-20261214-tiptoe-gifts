@@ -386,8 +386,8 @@ struct LegendBlock: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
             row(swatch: AnyView(RoundedRectangle(cornerRadius: 5).fill(Theme.lamp.opacity(0.45))), "見張りの光：入ると見つかる")
-            row(swatch: AnyView(RoundedRectangle(cornerRadius: 5).stroke(Theme.lamp, style: StrokeStyle(lineWidth: 1.5, dash: [4, 3])))), "点線：次の手で光る所")
-            row(swatch: AnyView(Capsule().fill(Color(hex: 0x3B4F90)).overlay(Capsule().stroke(Theme.lamp.opacity(0.7), lineWidth: 1)))), "きしむ床：近くの犬が振り向く")
+            row(swatch: AnyView(RoundedRectangle(cornerRadius: 5).stroke(Theme.lamp, style: StrokeStyle(lineWidth: 1.5, dash: [4, 3]))), "点線：次の手で光る所")
+            row(swatch: AnyView(Capsule().fill(Color(hex: 0x3B4F90)).overlay(Capsule().stroke(Theme.lamp.opacity(0.7), lineWidth: 1))), "きしむ床：近くの犬が振り向く")
             row(swatch: AnyView(RoundedRectangle(cornerRadius: 6).fill(Theme.kotatsu))), "こたつ：入っている間は見えない")
             row(swatch: AnyView(RoundedRectangle(cornerRadius: 3).fill(Color(hex: 0xB7C3E6)).frame(height: 8))), "ついたて：光をさえぎる")
         }

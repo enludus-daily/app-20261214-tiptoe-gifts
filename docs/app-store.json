@@ -1,21 +1,21 @@
 {
   "_doc": "App Store Connect に API で入れる情報（.github/workflows/asc.yml の metadata が読む）。文字数：name・subtitle 30、keywords 100（カンマ区切り）、promotionalText 170、description 4000。カテゴリの ID は EDUCATION・PRODUCTIVITY・UTILITIES・LIFESTYLE・HEALTH_AND_FITNESS など。審査への提出と App プライバシーの申告は本人が行う。",
   "locale": "ja",
-  "name": "",
-  "subtitle": "",
-  "primaryCategory": "",
-  "secondaryCategory": "",
+  "name": "しのび足の配達",
+  "subtitle": "見張りの光をよける雪の夜のパズル",
+  "primaryCategory": "GAMES",
+  "secondaryCategory": "ENTERTAINMENT",
   "supportUrl": "https://github.com/enludus-daily/app-20261214-tiptoe-gifts/issues",
   "privacyPolicyUrl": "https://github.com/enludus-daily/app-20261214-tiptoe-gifts/blob/main/PRIVACY.md",
-  "keywords": "",
-  "promotionalText": "",
-  "description": "",
-  "whatToTest": "",
+  "keywords": "パズル,ステルス,ターン制,冬,雪,夜,贈り物,配達,こっそり,猫,犬,こたつ,最短,詰め,脳トレ,オフライン",
+  "promotionalText": "雪の夜、屋根を外した家に煙突から入り、眠る子の枕元へ贈り物を。1 歩動くと、起きている子も猫も犬も 1 歩。黄色い光をよけて、最短の手で配ろう。",
+  "description": "雪の夜。屋根を外して上から見た家に、煙突から入ります。眠る子の枕元（靴下の所）に贈り物をそっと置いて、煙突へもどれば配達成功。\n\n■ 1 歩うごくと、みんなも 1 歩\nターン制のしのび足パズルです。あなたが 1 マス動くか「待つ」と、起きている子は向きを変え、猫は決まった道を歩きます。見張りの黄色い光に入ると見つかります。点線は次の手で光る所。光の動きを読んで、すき間をすり抜けます。\n\n■ 家の物を使う\n・きしむ床：踏むと近くの犬が音の方を向く。わざと鳴らして、犬の目をそらすことも\n・こたつ：入っている間は見えない\n・ついたて：光をさえぎる\n\n■ 少ない手数ほど星が増える\nどの家にも最短の手数があります（すべての家を解き手で確かめています）。最短で星 3 つ、+2 手までで星 2 つ。\n\n■ 見つかってもだいじょうぶ\n1 手もどせば、そのまま続けられます。減点はありません。\n\n■ 毎晩かわる「今夜の一軒」\n毎日ちがう家が 1 軒。続けた夜の数が増えていきます。配った家の窓には灯がともり、雪の町が少しずつ明るくなります。\n\n■ 無料と Pro\n1〜10 軒目と今夜の一軒は、ずっと無料。Pro（買い切り）で 11〜30 軒目（犬が出る家・枕元が 2 つの家）、足あと（ここからの最短の 3 手を光らせるヒント）、マフラーの色 4 つ。\n\nアカウント・広告・解析はありません。記録はこの端末の中だけに残ります。",
+  "whatToTest": "1 軒目を配り終えて星が出るか。見つかったときに「1 手もどす」で続けられるか。今夜の一軒。11 軒目以降と「足あと」（お試し 1 回のあと）で Pro の画面が出るか。サンドボックスで購入と復元。英語の画面。",
   "en-US": {
-    "name": "",
-    "subtitle": "",
-    "keywords": "",
-    "promotionalText": "",
-    "description": ""
+    "name": "Tiptoe Gifts",
+    "subtitle": "A snowy-night stealth puzzle",
+    "keywords": "stealth,puzzle,turn based,sneak,winter,snow,night,gift,delivery,cozy,cat,dog,logic,offline,brain",
+    "promotionalText": "Slip down the chimney on a snowy night and leave a gift by a sleeping child. Every step you take, the wakeful kids, cats and dogs take one too. Dodge their glow.",
+    "description": "A snowy night. Look down into a house with its roof lifted off, slip in by the chimney, leave a gift by the sleeping child's stocking, and get back to the chimney unseen.\n\nYOU STEP, THEY STEP\nA turn-based stealth puzzle. Each time you move or wait, wakeful children turn, cats walk their rounds, and dogs keep watch. Step into a yellow glow and you're seen. Dashed squares show where the glow lands next turn—read it and slip through the gaps.\n\nUSE THE HOUSE\n- Creaky boards: nearby dogs turn toward the sound. Make noise on purpose to look them away.\n- Kotatsu: hide underneath and nobody can see you.\n- Folding screens: block the light.\n\nFEWER MOVES, MORE STARS\nEvery house has a shortest route, verified by a solver. Match it for 3 stars, within 2 moves for 2.\n\nGETTING SEEN IS OK\nUndo one move and keep going. No penalties.\n\nTONIGHT'S HOUSE\nA new house every night, and a streak of nights delivered. Every house you finish lights its windows, and the snowy town slowly glows.\n\nFREE AND PRO\nHouses 1–10 and Tonight's House are always free. Pro (one-time purchase) adds Houses 11–30 with dogs and two-stocking homes, hints that light the next 3 moves of the shortest route, and 4 scarf colors.\n\nNo accounts, ads, or analytics. Your records stay on this device."
   }
 }

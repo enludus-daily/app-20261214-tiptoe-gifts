@@ -3,15 +3,23 @@
   "products": [
     {
       "type": "NON_CONSUMABLE",
-      "productId": "com.enludus.daily.template.pro",
+      "productId": "com.enludus.daily.036.pro",
       "referenceName": "Pro",
       "price": 480,
       "familySharable": true,
-      "reviewNote": "Pro を買うと、すべての〇〇と詳しい振り返りが使えます。課金の画面は設定 > Pro から開けます。",
+      "reviewNote": "Pro を買うと、11〜30 軒目（20 軒）、足あと（ここからの最短の 3 手を光らせるヒント。何度でも）、マフラーの色 3 つ（緑・金・青）が使えます。課金の画面は、ホームの PRO の家・遊ぶ画面の「足あと」（お試し 1 回のあと）・設定 > Pro について から開けます。",
       "reviewScreenshot": "docs/iap/paywall.png",
       "localizations": [
-        {"locale": "ja", "name": "Pro", "description": "すべての〇〇と詳しい振り返り"},
-        {"locale": "en-US", "name": "Pro", "description": "All 〇〇 and detailed reviews"}
+        {
+          "locale": "ja",
+          "name": "しのび足の配達 Pro",
+          "description": "30 軒・足あと・マフラー 4 色"
+        },
+        {
+          "locale": "en-US",
+          "name": "Tiptoe Gifts Pro",
+          "description": "30 houses, hints, 4 scarves"
+        }
       ]
     }
   ]

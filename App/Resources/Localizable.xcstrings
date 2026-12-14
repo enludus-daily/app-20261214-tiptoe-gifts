@@ -1,42 +1,1202 @@
 {
   "sourceLanguage": "ja",
   "strings": {
-    "はじめる": {
+    "%@ で買う（1 回だけ）": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start"
+            "value": "Buy for %@ (one time)"
           }
         }
       }
     },
-    "リセット": {
+    "%lld 手で配った": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reset"
+            "value": "Delivered in %lld moves"
           }
         }
       }
     },
-    "1 たす": {
+    "%lld 手で配った。もっと短くできる？": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add 1"
+            "value": "Delivered in %lld moves. Can you do fewer?"
           }
         }
       }
     },
-    "回数 %lld": {
+    "%lld 軒目": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Count %lld"
+            "value": "House %lld"
+          }
+        }
+      }
+    },
+    "%lld 軒目へ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Go to House %lld"
+          }
+        }
+      }
+    },
+    "1 手もどす": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Undo 1 move"
+          }
+        }
+      }
+    },
+    "1 歩うごくと、みんなも 1 歩": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You take a step, they take a step"
+          }
+        }
+      }
+    },
+    "1 軒目から。配った家の窓に灯がともります。星 1 つで次の家が開きます。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Start with House 1. Every house you deliver to lights its windows. One star opens the next house."
+          }
+        }
+      }
+    },
+    "1 軒目へ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Go to House 1"
+          }
+        }
+      }
+    },
+    "Pro について": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "About Pro"
+          }
+        }
+      }
+    },
+    "Pro をもどしました。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro restored."
+          }
+        }
+      }
+    },
+    "Pro を使っています": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You have Pro"
+          }
+        }
+      }
+    },
+    "¥480 で買う（1 回だけ）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buy for ¥480 (one time)"
+          }
+        }
+      }
+    },
+    "あと 20 軒（11〜30 軒目）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "20 more houses (11–30)"
+          }
+        }
+      }
+    },
+    "あわてない。1 手もどせば、そのまま続けられます。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Don't panic. Undo one move and keep going."
+          }
+        }
+      }
+    },
+    "いまは App Store につながりません。少しあとでもう一度。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Can't reach the App Store right now. Please try again soon."
+          }
+        }
+      }
+    },
+    "きしむ床を踏むと、近くの犬が音の方を向く。こたつに入っている間は見えない。ついたては光をさえぎる。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Step on a creaky board and nearby dogs turn toward the sound. Under the kotatsu, nobody can see you. Folding screens block the light."
+          }
+        }
+      }
+    },
+    "きしむ床：近くの犬が振り向く": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Creaky board: nearby dogs turn"
+          }
+        }
+      }
+    },
+    "ぎぃ…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Creak…"
+          }
+        }
+      }
+    },
+    "こたつ：入っている間は見えない": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kotatsu: hide underneath"
+          }
+        }
+      }
+    },
+    "しのび足の配達": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiptoe Gifts"
+          }
+        }
+      }
+    },
+    "しのび足の配達 Pro": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiptoe Gifts Pro"
+          }
+        }
+      }
+    },
+    "そっと置いた": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gift placed"
+          }
+        }
+      }
+    },
+    "ついたて：光をさえぎる": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Folding screen: blocks the light"
+          }
+        }
+      }
+    },
+    "つまったら、ここからの最短の 3 手を光らせる。何度でも。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stuck? Light up the next 3 moves of the shortest route from here. As often as you like."
+          }
+        }
+      }
+    },
+    "とばす": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skip"
+          }
+        }
+      }
+    },
+    "はじめの案内をもう一度": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show the intro again"
+          }
+        }
+      }
+    },
+    "ひやり": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close calls"
+          }
+        }
+      }
+    },
+    "ふたごの家": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Twins' House"
+          }
+        }
+      }
+    },
+    "もう一度": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Again"
+          }
+        }
+      }
+    },
+    "もどす": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Undo"
+          }
+        }
+      }
+    },
+    "もどせる購入は見つかりませんでした。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No purchases to restore."
+          }
+        }
+      }
+    },
+    "もみの木の家": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fir Tree House"
+          }
+        }
+      }
+    },
+    "もみの緑": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fir green"
+          }
+        }
+      }
+    },
+    "もみの緑・灯の金・冬空の青。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fir green, lamplight gold, winter-sky blue."
+          }
+        }
+      }
+    },
+    "りんご畑の家": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orchard House"
+          }
+        }
+      }
+    },
+    "ろうそく屋の家": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Candlemaker's House"
+          }
+        }
+      }
+    },
+    "パン屋の二階": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Above the Bakery"
+          }
+        }
+      }
+    },
+    "マフラーの色": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scarf color"
+          }
+        }
+      }
+    },
+    "マフラーの色 4 つ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "4 scarf colors"
+          }
+        }
+      }
+    },
+    "上へ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Up"
+          }
+        }
+      }
+    },
+    "下へ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Down"
+          }
+        }
+      }
+    },
+    "丘のふもとの家": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Foot of the Hill"
+          }
+        }
+      }
+    },
+    "井戸のある家": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "House by the Well"
+          }
+        }
+      }
+    },
+    "今夜だけの家": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tonight only"
+          }
+        }
+      }
+    },
+    "今夜の一軒": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tonight's House"
+          }
+        }
+      }
+    },
+    "今夜の一軒と 1〜10 軒目は、ずっと無料。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tonight's House and Houses 1–10 are always free."
+          }
+        }
+      }
+    },
+    "光＝見られている・点線＝次の手で光る・ぎぃ＝犬が振り向く・こたつ＝隠れる": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Glow = seen · Dashed = lit next turn · Creak = dogs turn · Kotatsu = hide"
+          }
+        }
+      }
+    },
+    "冬空の青": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Winter blue"
+          }
+        }
+      }
+    },
+    "右へ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Right"
+          }
+        }
+      }
+    },
+    "坂の上の家": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "House on the Slope"
+          }
+        }
+      }
+    },
+    "夜を、もっと長く": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Make the night longer"
+          }
+        }
+      }
+    },
+    "大きな窓の家": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Big Window House"
+          }
+        }
+      }
+    },
+    "家の中": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inside the house"
+          }
+        }
+      }
+    },
+    "家の物を使う": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use the house"
+          }
+        }
+      }
+    },
+    "左へ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Left"
+          }
+        }
+      }
+    },
+    "庭師の家": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gardener's House"
+          }
+        }
+      }
+    },
+    "待つ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wait"
+          }
+        }
+      }
+    },
+    "承認を待っています。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waiting for approval."
+          }
+        }
+      }
+    },
+    "振動": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Haptics"
+          }
+        }
+      }
+    },
+    "星": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stars"
+          }
+        }
+      }
+    },
+    "星 %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld stars"
+          }
+        }
+      }
+    },
+    "星見の家": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stargazer's House"
+          }
+        }
+      }
+    },
+    "時計屋の家": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clockmaker's House"
+          }
+        }
+      }
+    },
+    "最初から": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restart"
+          }
+        }
+      }
+    },
+    "最短の道。星 3 つ。ひやり %lld 回": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shortest route. 3 stars. %lld close calls"
+          }
+        }
+      }
+    },
+    "最短より %lld 手多い（目標 %lld 手）。ひやり %lld 回": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld over the best (%lld moves). %lld close calls"
+          }
+        }
+      }
+    },
+    "本屋の奥": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back of the Bookshop"
+          }
+        }
+      }
+    },
+    "森のはずれの家": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edge of the Woods"
+          }
+        }
+      }
+    },
+    "楽器屋の家": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Music Shop House"
+          }
+        }
+      }
+    },
+    "橋のたもとの家": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "House by the Bridge"
+          }
+        }
+      }
+    },
+    "次の家へ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next house"
+          }
+        }
+      }
+    },
+    "次の手で光る所（点線）を見せる": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show next turn's glow (dashed)"
+          }
+        }
+      }
+    },
+    "次へ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next"
+          }
+        }
+      }
+    },
+    "毎晩かわる 1 軒。今夜はまだ配っていない。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A new house every night. Not delivered yet tonight."
+          }
+        }
+      }
+    },
+    "毛糸屋の家": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yarn Shop House"
+          }
+        }
+      }
+    },
+    "湖のほとりの家": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lakeside House"
+          }
+        }
+      }
+    },
+    "灯った家 %lld/30": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lit houses %lld/30"
+          }
+        }
+      }
+    },
+    "灯の金": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lamp gold"
+          }
+        }
+      }
+    },
+    "灯台守の家": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lighthouse Keeper's"
+          }
+        }
+      }
+    },
+    "点線は、次の手で光る所。待つと見張りだけが動く。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dashed squares light up next turn. Wait to let only the watchers move."
+          }
+        }
+      }
+    },
+    "点線：次の手で光る所": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dashed: lit next turn"
+          }
+        }
+      }
+    },
+    "煙突から入って、靴下の所に置き、煙突へもどる。黄色の光に入らない。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In by the chimney, leave the gift at the stocking, back to the chimney. Stay out of the yellow glow."
+          }
+        }
+      }
+    },
+    "煙突の高い家": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tall Chimney House"
+          }
+        }
+      }
+    },
+    "犬に見つかった": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The dog saw you"
+          }
+        }
+      }
+    },
+    "猫と犬がふえ、枕元が 2 つの家も。1 軒ずつ、最短の手数がある。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "More cats and dogs, and homes with two stockings. Each has a shortest route."
+          }
+        }
+      }
+    },
+    "猫に見つかった": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The cat saw you"
+          }
+        }
+      }
+    },
+    "町へもどる": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back to town"
+          }
+        }
+      }
+    },
+    "町長の家": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Mayor's House"
+          }
+        }
+      }
+    },
+    "目標 %lld 手": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Best %lld"
+          }
+        }
+      }
+    },
+    "眠る子の枕元（靴下の所）に贈り物を置いて、煙突へもどれば配達成功。少ない手数ほど星が増えます。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leave a gift by the sleeping child's stocking, then slip back up the chimney. Fewer moves, more stars."
+          }
+        }
+      }
+    },
+    "石だたみの家": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cobblestone House"
+          }
+        }
+      }
+    },
+    "粉ひき小屋": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Old Mill"
+          }
+        }
+      }
+    },
+    "続けた夜 %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Night streak %lld"
+          }
+        }
+      }
+    },
+    "見張りの光：入ると見つかる": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Watcher's glow: step in and you're seen"
+          }
+        }
+      }
+    },
+    "記録": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your records"
+          }
+        }
+      }
+    },
+    "記録はこの端末の中だけに残ります。アカウント・広告・解析はありません。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Records stay on this device only. No accounts, ads, or analytics."
+          }
+        }
+      }
+    },
+    "設定": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        }
+      }
+    },
+    "買い切り。月ごとの支払いはありません。家族で共有できます。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "One-time purchase. No subscription. Works with Family Sharing."
+          }
+        }
+      }
+    },
+    "買えませんでした。もう一度お試しください。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The purchase didn't go through. Please try again."
+          }
+        }
+      }
+    },
+    "購入を復元": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restore Purchases"
+          }
+        }
+      }
+    },
+    "贈り物 %lld/%lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gifts %lld/%lld"
+          }
+        }
+      }
+    },
+    "赤": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Red"
+          }
+        }
+      }
+    },
+    "赤い戸の家": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Red Door House"
+          }
+        }
+      }
+    },
+    "起きていた子と目が合った": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A child was awake and saw you"
+          }
+        }
+      }
+    },
+    "起きている子・猫・犬の黄色い光に入ると見つかる。点線は次の手で光る所。「待つ」で見張りだけを動かせます。見つかっても、1 手もどせば続けられます。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Step into the yellow glow of a wakeful child, cat, or dog and you're seen. Dashed squares light up next turn. “Wait” lets only the watchers move. If you're seen, undo one move and carry on."
+          }
+        }
+      }
+    },
+    "足あと": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hint"
+          }
+        }
+      }
+    },
+    "足音と鈴の音": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Footsteps and bells"
+          }
+        }
+      }
+    },
+    "郵便局の上": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Above the Post Office"
+          }
+        }
+      }
+    },
+    "配った贈り物": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gifts given"
+          }
+        }
+      }
+    },
+    "鐘つきの家": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bell Ringer's House"
+          }
+        }
+      }
+    },
+    "閉じる": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close"
+          }
+        }
+      }
+    },
+    "雪だるまの家": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snowman House"
+          }
+        }
+      }
+    },
+    "雪の夜、煙突から": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Down the chimney on a snowy night"
+          }
+        }
+      }
+    },
+    "雪の夜、眠る子の枕元へ。見張りの光をよけて。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snowy night, sleeping children. Dodge the watchers' glow."
+          }
+        }
+      }
+    },
+    "雪の町": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snowy town"
+          }
+        }
+      }
+    },
+    "青い屋根の家": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blue Roof House"
+          }
+        }
+      }
+    },
+    "音と振動": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sound & haptics"
+          }
+        }
+      }
+    },
+    "風見どりの家": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Weathervane House"
+          }
+        }
+      }
+    },
+    "駅前の家": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "By the Station"
           }
         }
       }

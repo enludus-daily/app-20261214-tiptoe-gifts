@@ -191,6 +191,16 @@
         }
       }
     },
+    "ここからは配れない。もどすか、最初から。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No way through from here. Undo or restart."
+          }
+        }
+      }
+    },
     "こたつ：入っている間は見えない": {
       "localizations": {
         "en": {

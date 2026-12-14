@@ -28,6 +28,7 @@ EN = {
     "ついたて：光をさえぎる": "Folding screen: blocks the light",
     "つまったら、ここからの最短の 3 手を光らせる。何度でも。": "Stuck? Light up the next 3 moves of the shortest route from here. As often as you like.",
     "とばす": "Skip",
+    "ここからは配れない。もどすか、最初から。": "No way through from here. Undo or restart.",
     "はじめの案内をもう一度": "Show the intro again",
     "ひやり": "Close calls",
     "もう一度": "Again",

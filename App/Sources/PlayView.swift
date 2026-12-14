@@ -42,7 +42,13 @@ struct PlayView: View {
         VStack(spacing: 6) {
             header.padding(.horizontal, 16)
             board
-            LegendLine(stage: model.stage).padding(.horizontal, 16)
+            if model.hintUnreachable {
+                Text("ここからは配れない。もどすか、最初から。")
+                    .font(Theme.body(13, weight: .bold)).foregroundStyle(Theme.lamp)
+                    .frame(maxWidth: .infinity)
+            } else {
+                LegendLine(stage: model.stage).padding(.horizontal, 16)
+            }
         }
         .padding(.top, 4)
         .safeAreaInset(edge: .bottom) {

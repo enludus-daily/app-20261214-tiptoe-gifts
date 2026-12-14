@@ -52,14 +52,17 @@ struct PlayView: View {
 
     private var wide: some View {
         HStack(spacing: 28) {
+            Spacer(minLength: 0)
             board
+                .aspectRatio(CGFloat(model.stage.width) / CGFloat(model.stage.height), contentMode: .fit)
             VStack(alignment: .leading, spacing: 18) {
                 header
                 LegendBlock()
                 Spacer(minLength: 0)
                 panel
             }
-            .frame(width: 340)
+            .frame(width: 330)
+            Spacer(minLength: 0)
         }
         .padding(.horizontal, 28)
         .padding(.vertical, 20)
@@ -125,7 +128,7 @@ struct PlayView: View {
                 model.act(.wait)
             }
         }
-        .frame(height: 150)
+        .frame(height: 128)
     }
 
     private func hint() {
@@ -155,7 +158,7 @@ struct PlayView: View {
             }
         }
         .padding(16)
-        .frame(maxWidth: .infinity, minHeight: 150, alignment: .leading)
+        .frame(maxWidth: .infinity, minHeight: 128, alignment: .leading)
         .background(PanelBackground())
     }
 
@@ -189,7 +192,7 @@ struct PlayView: View {
             }
         }
         .padding(16)
-        .frame(maxWidth: .infinity, minHeight: 150, alignment: .leading)
+        .frame(maxWidth: .infinity, minHeight: 128, alignment: .leading)
         .background(PanelBackground())
     }
 
@@ -262,9 +265,9 @@ struct DPad: View {
     var body: some View {
         Grid(horizontalSpacing: 4, verticalSpacing: 4) {
             GridRow {
-                Color.clear.frame(width: 52, height: 46)
+                Color.clear.frame(width: 50, height: 40)
                 arrow(.n, "chevron.up", "main.up")
-                Color.clear.frame(width: 52, height: 46)
+                Color.clear.frame(width: 50, height: 40)
             }
             GridRow {
                 arrow(.w, "chevron.left", "main.left")
@@ -274,7 +277,7 @@ struct DPad: View {
                         Text("足あと").font(Theme.body(10, weight: .bold)).lineLimit(1).minimumScaleFactor(0.6)
                     }
                     .foregroundStyle(hintOn ? Theme.deep : Theme.lamp)
-                    .frame(width: 52, height: 46)
+                    .frame(width: 50, height: 40)
                     .background(Circle().fill(hintOn ? Theme.lamp : Theme.night))
                 }
                 .buttonStyle(PressStyle())
@@ -282,9 +285,9 @@ struct DPad: View {
                 arrow(.e, "chevron.right", "main.right")
             }
             GridRow {
-                Color.clear.frame(width: 52, height: 46)
+                Color.clear.frame(width: 50, height: 40)
                 arrow(.s, "chevron.down", "main.down")
-                Color.clear.frame(width: 52, height: 46)
+                Color.clear.frame(width: 50, height: 40)
             }
         }
         .fixedSize()
@@ -295,7 +298,7 @@ struct DPad: View {
             Image(systemName: icon)
                 .font(.system(size: 20, weight: .heavy))
                 .foregroundStyle(Theme.deep)
-                .frame(width: 52, height: 46)
+                .frame(width: 50, height: 40)
                 .background(RoundedRectangle(cornerRadius: Theme.radiusM, style: .continuous).fill(Theme.snow))
         }
         .buttonStyle(PressStyle())
@@ -385,11 +388,11 @@ struct LegendLine: View {
 struct LegendBlock: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
-            row(swatch: AnyView(RoundedRectangle(cornerRadius: 5).fill(Theme.lamp.opacity(0.45))), "見張りの光：入ると見つかる")
+            row(swatch: AnyView(RoundedRectangle(cornerRadius: 5).fill(Theme.lamp.opacity(0.6))), "見張りの光：入ると見つかる")
             row(swatch: AnyView(RoundedRectangle(cornerRadius: 5).stroke(Theme.lamp, style: StrokeStyle(lineWidth: 1.5, dash: [4, 3]))), "点線：次の手で光る所")
             row(swatch: AnyView(Capsule().fill(Color(hex: 0x3B4F90)).overlay(Capsule().stroke(Theme.lamp.opacity(0.7), lineWidth: 1))), "きしむ床：近くの犬が振り向く")
             row(swatch: AnyView(RoundedRectangle(cornerRadius: 6).fill(Theme.kotatsu)), "こたつ：入っている間は見えない")
-            row(swatch: AnyView(RoundedRectangle(cornerRadius: 3).fill(Color(hex: 0xB7C3E6)).frame(height: 8)), "ついたて：光をさえぎる")
+            row(swatch: AnyView(RoundedRectangle(cornerRadius: 3).fill(Color(hex: 0xE9DFC8)).overlay(RoundedRectangle(cornerRadius: 3).stroke(Theme.woodDark, lineWidth: 2)).frame(height: 9)), "ついたて：光をさえぎる")
         }
         .padding(14)
         .background(PanelBackground())

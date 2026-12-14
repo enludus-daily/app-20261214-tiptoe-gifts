@@ -151,7 +151,20 @@ struct HouseLayer: View, Equatable {
         switch tile {
         case .wall:
             ctx.fill(Path(r.insetBy(dx: -0.5, dy: -0.5)), with: .color(Theme.frost))
-            ctx.fill(Path(roundedRect: r.insetBy(dx: s * 0.12, dy: s * 0.12), cornerRadius: s * 0.1), with: .color(Theme.snow))
+            // 雪の積もった壁の上（となりの壁・外壁へつなげる）
+            let band = s * 0.34
+            let c = CGPoint(x: r.midX, y: r.midY)
+            ctx.fill(Path(roundedRect: CGRect(x: c.x - band / 2, y: c.y - band / 2, width: band, height: band), cornerRadius: band / 2), with: .color(Theme.snow))
+            for d in Dir.allCases {
+                let n = Pt(p.x + d.dx, p.y + d.dy)
+                let outside = n.x < 0 || n.y < 0 || n.x >= stage.width || n.y >= stage.height
+                guard outside || stage.tile(n) == .wall else { continue }
+                let len = s / 2 + (outside ? s * 0.2 : 0)
+                let seg = CGRect(x: d.dx == 0 ? c.x - band / 2 : (d.dx > 0 ? c.x : c.x - len),
+                                 y: d.dy == 0 ? c.y - band / 2 : (d.dy > 0 ? c.y : c.y - len),
+                                 width: d.dx == 0 ? band : len, height: d.dy == 0 ? band : len)
+                ctx.fill(Path(seg), with: .color(Theme.snow))
+            }
         case .chimney:
             let hearth = r.insetBy(dx: s * 0.06, dy: s * 0.06)
             ctx.fill(Path(roundedRect: hearth, cornerRadius: s * 0.1), with: .color(Color(hex: 0x6A3B33)))
@@ -189,17 +202,15 @@ struct HouseLayer: View, Equatable {
                 ctx.fill(Path(CGRect(x: o.x - 0.5, y: o.y, width: s * 0.13 + 1, height: s * 0.06)), with: .color(Theme.gift))
             }
         case .screen:
-            let inset = r.insetBy(dx: s * 0.06, dy: s * 0.26)
-            var zig = Path()
-            let n = 4
-            for k in 0...n {
-                let x = inset.minX + inset.width * CGFloat(k) / CGFloat(n)
-                let yy = k % 2 == 0 ? inset.minY : inset.maxY
-                if k == 0 { zig.move(to: CGPoint(x: x, y: yy)) } else { zig.addLine(to: CGPoint(x: x, y: yy)) }
+            // ついたて（上から見た 3 枚の屏風。灯を通さない）
+            let bar = CGRect(x: r.minX + s * 0.06, y: r.midY - s * 0.13, width: s * 0.88, height: s * 0.26)
+            ctx.fill(Path(roundedRect: bar.offsetBy(dx: 0, dy: s * 0.06), cornerRadius: s * 0.06), with: .color(Theme.deep.opacity(0.5)))
+            for k in 0..<3 {
+                let w = bar.width / 3
+                let panel = CGRect(x: bar.minX + CGFloat(k) * w, y: bar.minY + (k == 1 ? -s * 0.04 : s * 0.04), width: w - 1, height: bar.height)
+                ctx.fill(Path(roundedRect: panel, cornerRadius: s * 0.04), with: .color(Theme.woodDark))
+                ctx.fill(Path(roundedRect: panel.insetBy(dx: s * 0.035, dy: s * 0.05), cornerRadius: s * 0.02), with: .color(Color(hex: 0xE9DFC8)))
             }
-            ctx.stroke(zig, with: .color(Theme.deep.opacity(0.5)), style: StrokeStyle(lineWidth: s * 0.22, lineCap: .round, lineJoin: .round))
-            ctx.stroke(zig, with: .color(Color(hex: 0xB7C3E6)), style: StrokeStyle(lineWidth: s * 0.16, lineCap: .round, lineJoin: .round))
-            ctx.stroke(zig, with: .color(Theme.snow), style: StrokeStyle(lineWidth: s * 0.04, lineCap: .round, lineJoin: .round))
         case .table:
             let top = r.insetBy(dx: s * 0.12, dy: s * 0.12)
             ctx.fill(Path(ellipseIn: top.offsetBy(dx: 0, dy: s * 0.05)), with: .color(Theme.deep.opacity(0.45)))
@@ -288,7 +299,9 @@ struct ConeLayer: View, Equatable {
                 let alarm = caughtBy == i
                 for p in cells {
                     let r = geo.rect(p).insetBy(dx: 1.5, dy: 1.5)
-                    ctx.fill(Path(roundedRect: r, cornerRadius: s * 0.2), with: .color((alarm ? Theme.ember : Theme.lamp).opacity(alarm ? 0.5 : 0.3)))
+                    let color = alarm ? Theme.ember : Theme.lamp
+                    ctx.fill(Path(roundedRect: r, cornerRadius: s * 0.2), with: .color(color.opacity(0.58)))
+                    ctx.stroke(Path(roundedRect: r.insetBy(dx: 1, dy: 1), cornerRadius: s * 0.18), with: .color(color.opacity(0.9)), lineWidth: 1.2)
                 }
             }
             let nextOnly = Set(next.joined()).subtracting(nowSet)
@@ -366,8 +379,9 @@ struct WatcherSprite: View {
                     ears.move(to: CGPoint(x: 0.2 * s, y: 0.06 * s)); ears.addLine(to: CGPoint(x: 0.3 * s, y: 0.2 * s)); ears.addLine(to: CGPoint(x: 0.32 * s, y: 0.04 * s))
                     ctx.fill(ears, with: .color(Theme.catFur))
                     ctx.fill(ell(0.26, 0, 0.26, 0.26), with: .color(Theme.catFur))
-                    ctx.fill(ell(0.32, -0.05, 0.06, 0.06), with: .color(Theme.lamp))
-                    ctx.fill(ell(0.32, 0.05, 0.06, 0.06), with: .color(Theme.lamp))
+                    ctx.fill(ell(0.32, -0.05, 0.06, 0.06), with: .color(Theme.deep))
+                    ctx.fill(ell(0.32, 0.05, 0.06, 0.06), with: .color(Theme.deep))
+                    ctx.stroke(ell(-0.05, 0, 0.3, 0.12), with: .color(Color(hex: 0x8C93AE)), lineWidth: 0.025 * s)
                 case .dog:
                     ctx.fill(ell(-0.36, 0, 0.14, 0.08), with: .color(Theme.dogFur))
                     ctx.fill(ell(-0.06, 0, 0.56, 0.4), with: .color(Theme.dogFur))

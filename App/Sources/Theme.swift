@@ -24,7 +24,7 @@ enum Theme {
     static let kotatsu = Color(hex: 0xC8714A)
     static let skin = Color(hex: 0xF3D3B5)
     static let pajama = Color(hex: 0x86A6EA)
-    static let catFur = Color(hex: 0x3A3F5C)
+    static let catFur = Color(hex: 0xC3C9DD)
     static let dogFur = Color(hex: 0xC99C6C)
     static let gift = Color(hex: 0xE0493C)
 

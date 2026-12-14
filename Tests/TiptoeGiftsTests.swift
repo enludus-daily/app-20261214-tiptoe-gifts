@@ -249,9 +249,12 @@ struct ProgressTests {
     @Test func keepsTheBest() {
         var p = Progress()
         let s = Catalog.stage(1)
-        #expect(p.record(stage: s, moves: s.par + 1, stars: 2, closeCalls: 0, day: 0))
-        #expect(!p.record(stage: s, moves: s.par + 5, stars: 1, closeCalls: 0, day: 0))
-        #expect(p.record(stage: s, moves: s.par, stars: 3, closeCalls: 0, day: 0))
+        let first = p.record(stage: s, moves: s.par + 1, stars: 2, closeCalls: 0, day: 0)
+        let worse = p.record(stage: s, moves: s.par + 5, stars: 1, closeCalls: 0, day: 0)
+        let better = p.record(stage: s, moves: s.par, stars: 3, closeCalls: 0, day: 0)
+        #expect(first)
+        #expect(!worse)
+        #expect(better)
         #expect(p.best[1]?.stars == 3)
     }
 
